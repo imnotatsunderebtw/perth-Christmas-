@@ -1,0 +1,28 @@
+
+
+p {
+
+
+color: black;
+
+}
+
+body{
+
+background-color:lightblue;
+
+}
+
+h1 {
+font-family : calibri;
+font-size : 30px;
+font-weight : bold
+background-color: white;
+}
+
+body{
+
+background-image: url("images/snow.jpg");
+
+background-repeat: repeat;
+{
